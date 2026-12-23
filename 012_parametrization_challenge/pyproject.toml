@@ -1,0 +1,10 @@
+[project]
+name = "012-parametrization-challenge"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "currencyconverter>=0.18.24",
+    "pytest>=9.2.0",
+]
